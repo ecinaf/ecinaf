@@ -62,13 +62,6 @@ A smart-irrigation web app for small-scale farmers. It takes a live seven-day fo
 Four years at Radisson London Heathrow, across two hotels with 895 bedrooms between them, tracing financial discrepancies in SAP S/4HANA to their root cause and writing the procedures that stop them recurring. Before that, statistics and quantitative methods at UCL and a foundation year in actuarial science. It's an odd route into software, but it means I've already met the users, the data and the deadlines.
 </details>
 
-### Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ecinaf&show_icons=true&theme=default&hide_border=true&hide_rank=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ecinaf&layout=compact&hide_border=true" alt="Top languages" height="165">
-</p>
-
 ---
 
 <p align="center">
